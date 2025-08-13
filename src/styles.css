@@ -1,1 +1,38 @@
-/* You can add global styles to this file, and also import other style files */
+@import "normalize.css";
+
+:root {
+  --white: white;
+  --green: lime;
+  --gradient-1: linear-gradient(180deg, #000000 0%, #00000000 100%);
+}
+
+@font-face {
+  font-family: "Commissioner";
+  src: url("../public/fonts/commissioner/Commissioner-VariableFont_FLAR,VOLM,slnt,wght.woff2")
+      format("woff2-variations"),
+    url("../public/fonts/commissioner/Commissioner-VariableFont_FLAR,VOLM,slnt,wght.ttf")
+      format("truetype-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+html {
+  box-sizing: border-box;
+}
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+html {
+  font-family: "Commissioner", sans-serif;
+}
+
+.container {
+  max-width: 1109px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 clamp(24px, 5vw, 48px);
+}
