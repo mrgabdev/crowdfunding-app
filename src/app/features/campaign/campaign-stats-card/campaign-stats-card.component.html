@@ -1,1 +1,23 @@
-<p>campaign-stats-card works!</p>
+<app-card>
+  <div class="content">
+    <div class="summary">
+      <div class="stat">
+        <span class="count">${{ current | number }}</span>
+        <span class="subject">of ${{ goal | number }} backed</span>
+      </div>
+      <div class="divider"></div>
+      <div class="stat">
+        <span class="count">{{ totalBackers | number }}</span>
+        <span class="subject">total backers</span>
+      </div>
+      <div class="divider"></div>
+      <div class="stat">
+        <span class="count">{{ daysLeft }}</span>
+        <span class="subject">days left</span>
+      </div>
+    </div>
+    <div class="progress-bar">
+      <div class="progress" [style.--progress-width]="progressPercent"></div>
+    </div>
+  </div>
+</app-card>

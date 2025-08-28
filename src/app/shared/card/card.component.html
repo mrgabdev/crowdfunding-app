@@ -1,1 +1,15 @@
-<p>card works!</p>
+<ng-container [ngSwitch]="tag">
+  <div *ngSwitchCase="'div'" class="card" [ngClass]="customClass">
+    <ng-container *ngTemplateOutlet="contentTemplate"></ng-container>
+  </div>
+  <section *ngSwitchCase="'section'" class="card" [ngClass]="customClass">
+    <ng-container *ngTemplateOutlet="contentTemplate"></ng-container>
+  </section>
+  <article *ngSwitchCase="'article'" class="card" [ngClass]="customClass">
+    <ng-container *ngTemplateOutlet="contentTemplate"></ng-container>
+  </article>
+</ng-container>
+
+<ng-template #contentTemplate>
+  <ng-content></ng-content>
+</ng-template>

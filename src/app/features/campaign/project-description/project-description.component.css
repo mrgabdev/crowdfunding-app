@@ -1,0 +1,17 @@
+.about {
+  display: flex;
+  flex-direction: column;
+
+  h2 {
+    margin-bottom: clamp(0.938rem, 0.673rem + 1.127vw, 1.688rem);
+  }
+}
+
+.about-text {
+  gap: var(--spacing-400, 32px);
+  margin-bottom: var(--spacing-400, 32px);
+
+  p:nth-child(1) {
+    margin-bottom: 2rem;
+  }
+}

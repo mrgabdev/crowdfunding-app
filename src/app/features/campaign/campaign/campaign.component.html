@@ -1,2 +1,17 @@
-<app-project-hero />
-<main class="container">page</main>
+<app-header />
+<main>
+  <article>
+    <app-project-hero />
+
+    <div class="project-info">
+      <app-campaing-title-card />
+
+      <app-campaign-stats-card />
+
+      <app-card [customClass]="'project-details'" [tag]="'section'">
+        <app-project-description />
+        <app-reward-list />
+      </app-card>
+    </div>
+  </article>
+</main>

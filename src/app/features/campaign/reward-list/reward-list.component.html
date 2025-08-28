@@ -1,1 +1,21 @@
-<p>reward-list works!</p>
+<div class="rewardList">
+  <app-card
+    *ngFor="let reward of rewardList"
+    [customClass]="{ rewardCard: true, disabled: !reward.quantity_left }"
+  >
+    <div class="reward-header">
+      <h3 class="reward-title">{{ reward.reward_name }}</h3>
+      <span class="reward-title__pledge">{{ reward.pledge_amount }}</span>
+    </div>
+    <p class="reward-description">
+      {{ reward.description }}
+    </p>
+    <div class="reward-footer">
+      <div class="reward-stats">
+        <span class="reward-quantity">{{ reward.quantity_left }} </span>
+        <span>left</span>
+      </div>
+      <app-button text="Select Reward" [isDisabled]="!reward.quantity_left" />
+    </div>
+  </app-card>
+</div>

@@ -1,0 +1,47 @@
+:host {
+  width: 100%;
+  @media (min-width: 376px) {
+    width: fit-content;
+  }
+}
+
+button {
+  padding: 0.9rem 2.2rem;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  outline: none;
+  border-radius: 33.5px;
+
+  text-align: center;
+  font-size: var(--btn-font-size, var(--text-preset-8-font-size));
+  line-height: var(--btn-line-height, var(--text-preset-8-line-height));
+  letter-spacing: var(
+    --btn-letter-spacing,
+    var(--text-preset-8-letter-spacing)
+  );
+
+  font-weight: 700;
+  color: var(--white);
+
+  cursor: pointer;
+
+  &:hover {
+    background-color: var(--green-700);
+  }
+
+  @media (min-width: 376px) {
+    width: fit-content;
+  }
+}
+
+button:disabled {
+  background: var(--gray-400);
+}
+
+.default {
+  background-color: var(--green-400);
+}

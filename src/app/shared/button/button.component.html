@@ -1,1 +1,9 @@
-<p>button works!</p>
+<button
+  [class]="variant"
+  [type]="type"
+  [attr.title]="ariaLabel"
+  [attr.aria-label]="ariaLabel"
+  [disabled]="isDisabled"
+>
+  {{ text }}
+</button>
